@@ -1,0 +1,44 @@
+Rule,Category,Priority,Description
+Color Contrast 4.5:1,Accessibility,CRITICAL,Text must have minimum 4.5:1 contrast ratio against background for WCAG AA
+Focus States Visible,Accessibility,CRITICAL,All interactive elements must have visible focus indicators for keyboard navigation
+Alt Text Required,Accessibility,CRITICAL,All meaningful images must have descriptive alt text
+Touch Target 44px,Interaction,CRITICAL,Minimum touch target size is 44x44 pixels for mobile accessibility
+Cursor Pointer,Interaction,CRITICAL,All clickable elements must have cursor: pointer
+Form Labels,Accessibility,CRITICAL,All form inputs must have associated labels using for attribute
+ARIA Labels,Accessibility,HIGH,Icon-only buttons need aria-label for screen readers
+Reduced Motion,Accessibility,HIGH,Respect prefers-reduced-motion media query for animations
+Keyboard Navigation,Accessibility,HIGH,Tab order must match visual reading order
+Loading States,Interaction,HIGH,Show loading indicators during async operations
+Error Feedback,Interaction,HIGH,Display clear error messages near the problem source
+Disable During Submit,Interaction,HIGH,Disable submit buttons during form submission
+Animation Duration,Animation,MEDIUM,Micro-interactions should be 150-300ms
+Transform Performance,Animation,MEDIUM,Use transform and opacity for animations not width/height
+Skeleton Screens,Loading,MEDIUM,Use skeleton loading for content-heavy sections
+Z-Index Scale,Layout,MEDIUM,Define z-index scale (10 20 30 50) to prevent stacking issues
+Viewport Meta,Responsive,HIGH,Include width=device-width initial-scale=1 viewport meta
+Mobile Font Size,Responsive,HIGH,Minimum 16px body text on mobile devices
+No Horizontal Scroll,Responsive,HIGH,Content must fit viewport width at all breakpoints
+Consistent Spacing,Layout,MEDIUM,Use 8px-based spacing scale throughout
+Line Height Body,Typography,MEDIUM,Body text should have 1.5-1.75 line height
+Line Length,Typography,MEDIUM,Limit text lines to 65-75 characters for readability
+Hover No Layout Shift,Interaction,MEDIUM,Hover states should not cause layout shifts
+Icon Consistency,Visual,MEDIUM,Use icons from single icon set (Heroicons Lucide)
+No Emoji Icons,Visual,HIGH,Use SVG icons not emojis for UI elements
+Theme Variables,Code,MEDIUM,Use CSS variables for colors not hardcoded values
+Fixed Nav Padding,Layout,HIGH,Account for fixed navbar height in content padding
+Border Visibility,Visual,MEDIUM,Borders must be visible in both light and dark modes
+Glass Light Mode,Visual,MEDIUM,Glass elements need higher opacity in light mode
+Floating Element Spacing,Layout,MEDIUM,Floating elements need margin from viewport edges
+Content Jumping,Performance,HIGH,Reserve space for async content to prevent layout shifts
+Image Optimization,Performance,HIGH,Use WebP format srcset and lazy loading for images
+Semantic HTML,Code,HIGH,Use correct HTML5 semantic elements (nav main article section)
+Button States,Interaction,MEDIUM,Buttons need hover active disabled states
+Link Underlines,Accessibility,MEDIUM,Links in body text should be underlined or clearly distinguishable
+Modal Focus Trap,Accessibility,HIGH,Modals must trap focus and return focus on close
+Skip Links,Accessibility,MEDIUM,Provide skip to content links for keyboard users
+Color Not Only Indicator,Accessibility,HIGH,Color alone should not convey information
+Table Accessibility,Accessibility,MEDIUM,Data tables need proper th scope and caption
+Video Captions,Accessibility,HIGH,Videos must have captions or transcripts
+Auto-play Disabled,Accessibility,MEDIUM,Audio/video should not auto-play with sound
+Scroll Behavior,Interaction,LOW,Use smooth scroll for in-page navigation
+Print Styles,Responsive,LOW,Consider print stylesheets for printable content

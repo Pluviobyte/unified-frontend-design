@@ -1,0 +1,31 @@
+Product Type,Industry,Primary (Hex),Secondary (Hex),CTA (Hex),Background (Hex),Text (Hex),Notes
+SaaS Dashboard,Technology,#0F172A,#3B82F6,#2563EB,#F8FAFC,#1E293B,Professional blue-gray scheme
+SaaS Dashboard,Technology,#18181B,#6366F1,#4F46E5,#FAFAFA,#27272A,Modern indigo accent
+E-commerce,Retail,#1F2937,#10B981,#059669,#FFFFFF,#111827,Trust-building green
+E-commerce,Luxury,#0A0A0A,#CA8A04,#EAB308,#1C1917,#FAFAF9,Gold-black luxury
+Fintech,Banking,#0F172A,#0EA5E9,#0284C7,#F0F9FF,#0C4A6E,Trustworthy blue
+Fintech,Crypto,#0D0D0D,#8B5CF6,#7C3AED,#18181B,#E5E5E5,Modern purple-dark
+Healthcare,Medical,#134E4A,#14B8A6,#0D9488,#F0FDFA,#115E59,Calming teal
+Healthcare,Wellness,#365314,#84CC16,#65A30D,#F7FEE7,#3F6212,Natural green
+Education,EdTech,#1E3A8A,#3B82F6,#2563EB,#EFF6FF,#1E40AF,Academic blue
+Education,Kids,#7C2D12,#F97316,#EA580C,#FFF7ED,#9A3412,Playful orange
+Beauty,Spa,#831843,#EC4899,#DB2777,#FDF2F8,#9D174D,Elegant pink
+Beauty,Skincare,#FAF8F3,#2F5D4E,#1D4036,#FEFDFB,#2C2C2C,Japanese minimal
+Food,Restaurant,#7F1D1D,#DC2626,#B91C1C,#FEF2F2,#991B1B,Appetizing red
+Food,Organic,#14532D,#22C55E,#16A34A,#F0FDF4,#166534,Fresh organic green
+Gaming,Esports,#0D0D0D,#FF00FF,#00FFFF,#1A1A1A,#FFFFFF,Cyberpunk neon
+Gaming,Casual,#4C1D95,#A855F7,#9333EA,#FAF5FF,#581C87,Fun purple
+Real Estate,Luxury,#1C1917,#A16207,#CA8A04,#FFFBEB,#78350F,Premium gold
+Real Estate,Modern,#0F172A,#64748B,#475569,#F8FAFC,#1E293B,Sophisticated gray
+Portfolio,Creative,#18181B,#F43F5E,#E11D48,#FFF1F2,#881337,Bold creative red
+Portfolio,Minimal,#FAFAFA,#18181B,#27272A,#FFFFFF,#09090B,Clean monochrome
+Agency,Digital,#020617,#6366F1,#4F46E5,#F8FAFC,#1E293B,Modern agency blue
+Agency,Creative,#FFFBEB,#D97706,#B45309,#FEF3C7,#92400E,Warm creative amber
+Travel,Adventure,#0C4A6E,#0EA5E9,#0284C7,#F0F9FF,#075985,Sky blue adventure
+Travel,Luxury,#1C1917,#78716C,#57534E,#FAF5F0,#292524,Elegant neutral
+Music,Streaming,#0A0A0A,#22C55E,#16A34A,#18181B,#FAFAFA,Spotify-inspired
+Music,Classical,#1C1917,#CA8A04,#A16207,#FFFBEB,#422006,Elegant gold
+Fitness,Gym,#18181B,#EF4444,#DC2626,#FEF2F2,#7F1D1D,Energetic red
+Fitness,Yoga,#365314,#84CC16,#65A30D,#ECFCCB,#3F6212,Calm natural green
+News,Media,#0F172A,#EF4444,#DC2626,#FFFFFF,#1E293B,Bold news red
+News,Tech,#18181B,#3B82F6,#2563EB,#F8FAFC,#27272A,Tech media blue

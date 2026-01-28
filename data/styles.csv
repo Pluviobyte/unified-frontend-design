@@ -1,0 +1,16 @@
+Style Category,Keywords,Primary Colors,Effects & Animation,Best For,CSS Key Properties
+Glassmorphism,glass transparent blur frost,Dark backgrounds with light overlays,Backdrop blur border glow,Dashboards modern apps,backdrop-filter: blur(16px); background: rgba(255 255 255 / 0.1); border: 1px solid rgba(255 255 255 / 0.2)
+Japanese Minimal,zen minimal paper beige quiet,Beige cream muted greens,Subtle transitions large whitespace,Reading apps notes portfolios,background: #FAF8F3; color: #2C2C2C; border-radius: 4px; box-shadow: 0 1px 3px rgba(0 0 0 / 0.04)
+Luxury Dark,luxury gold premium elegant,Black gold amber,Elegant transitions subtle glow,High-end brands VIP,background: #0A0A0A; color: #FAFAF9; accent: #CA8A04; box-shadow: 0 0 30px rgba(202 138 4 / 0.2)
+Brutalism,brutal raw bold industrial,High contrast black white,Hard edges offset shadows,Creative agencies art,border: 3px solid #000; box-shadow: 8px 8px 0 #000; font-weight: 900; text-transform: uppercase
+Cyberpunk,neon cyber futuristic glitch,Neon pink cyan yellow on dark,Glitch effects scanlines glow,Gaming tech futuristic,text-shadow: 0 0 10px currentColor; background: #0D0D0D; animation: glitch
+Soft Pastel,soft cute friendly kawaii,Pastel pink lavender mint,Bouncy animations rounded,Kids apps wellness,background: linear-gradient(135deg #FFC0CB #E6E6FA); border-radius: 24px
+Corporate Clean,professional business enterprise,Blue gray neutral,Subtle transitions clean,B2B SaaS enterprise,background: #F8FAFC; color: #0F172A; border: 1px solid #E2E8F0; border-radius: 8px
+Retro Vintage,retro vintage nostalgic,Sepia brown cream,Texture overlays,Restaurants crafts culture,background: #F5E6D3; font-family: serif; border: 2px solid #8B4513
+Organic Natural,natural organic eco green,Green earth tones,Organic shapes leaf patterns,Eco brands wellness food,background: #F0FDF4; color: #166534; border-radius: 30% 70% 70% 30%
+Neumorphism,soft shadow 3d raised pressed,Monochrome light gray,Soft shadows inset/outset,Controls settings music,background: #E0E5EC; box-shadow: 8px 8px 16px #A3B1C6 -8px -8px 16px #FFFFFF
+Bento Grid,bento grid cards modular,Any color scheme,Staggered entry hover lift,Dashboards portfolios,display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit minmax(200px 1fr))
+Editorial,magazine editorial typography,High contrast text-focused,Scroll reveal large type,Blogs magazines articles,font-size: clamp(2rem 5vw 4rem); line-height: 1.2; letter-spacing: -0.02em
+Gradient Mesh,gradient colorful vibrant,Multi-color gradients,Animated gradients,Landing pages creative,background: linear-gradient(135deg #667eea 0% #764ba2 100%); animation: gradient-shift
+Monochrome,minimal black white gray,Pure black white gray only,Minimal transitions,Portfolios photography,background: #FFFFFF; color: #000000; --gray-500: #737373
+Skeuomorphism,realistic texture 3d material,Rich textures gradients,3D transforms shadows,Games nostalgia apps,background: linear-gradient(180deg #E5E5E5 #CCCCCC); border: 1px solid #999; box-shadow: inset 0 1px 0 #FFF
